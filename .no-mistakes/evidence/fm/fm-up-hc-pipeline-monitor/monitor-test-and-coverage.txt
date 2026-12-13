@@ -1,0 +1,17 @@
+1..13
+ok - observe is opt-in and opens nothing without the flag
+ok - observe opens one monitor for the active run without a worker label
+ok - re-observing the same run is idempotent
+ok - a newer run replaces the monitor
+ok - a finished run changes nothing
+ok - non-hc tasks are skipped
+ok - close removes only this task's monitor
+ok - close with no monitor succeeds
+ok - monitor opens in the worker's actual space
+ok - close reports an unreadable listing or failed removal
+ok - a finished monitor is replaced while its run stays active
+ok - the monitor attaches in the resolved no-mistakes home
+ok - observe yields to teardown's lifecycle lock
+FM_TEST_COMPLETE
+---
+FM_TEST_COVERAGE ok total=341 parallel=27 parallel_max_ms=850004 parallel_imbalance_ms=1977 parallel_unhinted=0 serial=298 serial_shards=11 serial_unhinted=44 serial_max_ms=1196081 serial_budget_ms=1200000 herdr=16
