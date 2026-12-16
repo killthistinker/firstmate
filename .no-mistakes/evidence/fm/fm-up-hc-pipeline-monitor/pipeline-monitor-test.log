@@ -1,0 +1,19 @@
+1..13
+ok - observe is opt-in and opens nothing without the flag
+ok - observe opens one monitor for the active run without a worker label
+ok - re-observing the same run is idempotent
+ok - a newer run replaces the monitor
+ok - a finished run changes nothing
+ok - non-hc tasks are skipped
+ok - close removes only this task's monitor
+ok - close with no monitor succeeds
+ok - monitor opens in the worker's actual space
+ok - close reports an unreadable listing or failed removal
+ok - a finished monitor is replaced once per run while its run stays active
+ok - the monitor attaches in the resolved no-mistakes home
+ok - observe yields to teardown's lifecycle lock
+FM_TEST_COMPLETE
+
+real	0m3,112s
+user	0m1,430s
+sys	0m2,060s
